@@ -1,0 +1,10 @@
+
+Skapa en array som innehåller alla namn
+
+användaren skriver in en siffra
+  Kolla så den är mellan 5 och 15
+  spara den som "siffra"
+
+if satserna skriver ut namn beroende 
+    på vilken siffra användaren har skrivit
+    namnet ska ej vara längre än siffran
